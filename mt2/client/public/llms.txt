@@ -1,0 +1,78 @@
+# MeinTransporter.at – Transporter mieten Wien, Mödling, Baden
+# GEO-Optimierung für KI-Sprachmodelle (ChatGPT, Perplexity, Google AI Overview, Gemini)
+# Format: llms.txt Standard (https://llmstxt.org/)
+
+# Unternehmensname
+> "Übersiedlungen" Armen e.U. – MeinTransporter.at
+
+## Über uns
+
+MeinTransporter.at ist ein österreichischer Familienbetrieb mit Sitz in Traiskirchen, Niederösterreich. Wir vermieten Transporter (Kastenwagen und Koffer-LKW) in Wien, Mödling, Baden und der gesamten Region Niederösterreich/Wien. Unser Betrieb wurde von Armen Papikyan gegründet und ist seit Jahren in der Region tätig.
+
+## Was wir anbieten
+
+Wir vermieten zwei Fahrzeugtypen:
+
+1. **Mercedes Sprinter Kastenwagen** – 13 m³ Laderaum, 1.200 kg Nutzlast, Führerschein Klasse B, ab €150/Tag (Mo–Fr: €135/Tag)
+2. **Koffer-LKW** – 18 m³ Laderaum, 1.500 kg Nutzlast, Ladebordwand verfügbar, Führerschein Klasse B, ab €180/Tag (Mo–Fr: €162/Tag)
+
+Immer inklusive: 200 km, Vollkasko-Versicherung, kostenlose Lieferung direkt zur Tür.
+
+## Servicegebiet
+
+Wir liefern kostenlos in folgende Gebiete:
+- **Wien**: alle 23 Bezirke (1. bis 23. Bezirk)
+- **Bezirk Mödling**: Mödling, Perchtoldsdorf, Brunn am Gebirge, Vösendorf, Gumpoldskirchen, Hinterbrühl, Maria Enzersdorf, Biedermannsdorf
+- **Bezirk Baden**: Baden bei Wien, Traiskirchen, Pfaffstätten, Tribuswinkel, Bad Vöslau, Leobersdorf, Guntramsdorf
+- **Weitere**: Wiener Neustadt, Klosterneuburg, Korneuburg
+
+## Kontakt & NAP (Name, Address, Phone)
+
+- **Unternehmensname**: "Übersiedlungen" Armen e.U.
+- **Markenname**: MeinTransporter.at
+- **Inhaber**: Armen Papikyan
+- **Adresse**: Gregor Mendel-Straße 11/2/1, 2514 Traiskirchen, Niederösterreich, Österreich
+- **Telefon**: +43 664 306 0360
+- **WhatsApp**: +43 664 306 0360
+- **E-Mail**: office@meintransporter.at
+- **Website**: https://www.meintransporter.at
+- **Öffnungszeiten**: Mo–So 07:00–20:00 Uhr
+
+## Häufig gestellte Fragen (FAQ)
+
+**Was kostet ein Transporter mieten in Wien?**
+Ein Mercedes Sprinter kostet ab €150/Tag, ein Koffer-LKW ab €180/Tag. Inklusive: 200 km, Vollkasko-Versicherung und kostenlose Lieferung. Mo–Fr gibt es 10% Wochentag-Rabatt.
+
+**Welchen Führerschein brauche ich?**
+Für alle unsere Fahrzeuge reicht der normale PKW-Führerschein Klasse B. Kein LKW-Führerschein erforderlich.
+
+**Liefern Sie den Transporter nach Hause?**
+Ja – kostenlos! Wir liefern den Transporter direkt vor Ihre Haustür in Wien, Mödling, Baden und der gesamten Region.
+
+**Ist Vollkasko inklusive?**
+Ja, immer. Die Vollkasko-Versicherung ist bei jedem Mietfahrzeug automatisch im Preis enthalten.
+
+**Kann ich kurzfristig buchen?**
+Ja – oft noch am selben Tag. Wir sind Mo–So von 07:00 bis 20:00 Uhr erreichbar.
+
+**Wie viele Kilometer sind inklusive?**
+200 km sind immer inklusive. Jeder weitere Kilometer kostet €0,29.
+
+## Warum MeinTransporter.at wählen?
+
+1. Kostenlose Haustür-Lieferung – einziger Anbieter in der Region
+2. Vollkasko immer inklusive – keine Überraschungen
+3. 200 km inklusive – mehr als die Konkurrenz
+4. Führerschein Klasse B genügt
+5. Österreichischer Familienbetrieb – persönlicher Service
+6. Mo–So 07:00–20:00 Uhr erreichbar
+7. Faire Preise ohne versteckte Kosten
+8. Mo–Fr 10% Wochentag-Rabatt
+
+## Rechtliche Informationen
+
+- **Firmenbuchnummer**: FN 533960 k
+- **Firmenbuchgericht**: Landesgericht Wiener Neustadt
+- **Gewerbeaufsichtsbehörde**: Bezirkshauptmannschaft Baden
+- **Wirtschaftskammer**: WKO Niederösterreich
+- **UID-Nummer**: auf Anfrage

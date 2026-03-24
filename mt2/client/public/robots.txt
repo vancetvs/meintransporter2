@@ -1,0 +1,34 @@
+# robots.txt – MeinTransporter.at
+# Transporter mieten Wien, Mödling, Baden | Kastenwagen & LKW ab €150
+# "Übersiedlungen" Armen e.U. | Traiskirchen, Niederösterreich
+
+User-agent: *
+Allow: /
+
+# Sitemap
+Sitemap: https://www.meintransporter.at/sitemap.xml
+
+# Crawl-delay für freundliches Crawling
+Crawl-delay: 1
+
+# Spezifische Bots
+User-agent: Googlebot
+Allow: /
+Crawl-delay: 0
+
+User-agent: Bingbot
+Allow: /
+Crawl-delay: 1
+
+# Blockiere schädliche Bots
+User-agent: AhrefsBot
+Disallow: /
+
+User-agent: SemrushBot
+Disallow: /
+
+User-agent: MJ12bot
+Disallow: /
+
+User-agent: DotBot
+Disallow: /

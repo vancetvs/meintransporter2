@@ -1,0 +1,16 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 32 32" width="32" height="32">
+  <!-- Background: dark -->
+  <rect width="32" height="32" fill="#1A1A1A"/>
+  <!-- Austrian flag stripes -->
+  <rect y="0" width="32" height="10.67" fill="#CC0000"/>
+  <rect y="10.67" width="32" height="10.67" fill="#FFFFFF"/>
+  <rect y="21.33" width="32" height="10.67" fill="#CC0000"/>
+  <!-- Truck icon overlay -->
+  <path d="M6 10 L6 20 L26 20 L26 14 L22 10 Z" fill="#1A1A1A" opacity="0.85"/>
+  <path d="M7 11 L7 19 L21 19 L21 11 Z" fill="white" opacity="0.9"/>
+  <path d="M21 13 L21 19 L25 19 L25 14.5 Z" fill="white" opacity="0.9"/>
+  <circle cx="10" cy="20" r="2" fill="#1A1A1A"/>
+  <circle cx="10" cy="20" r="1.2" fill="#CC0000"/>
+  <circle cx="22" cy="20" r="2" fill="#1A1A1A"/>
+  <circle cx="22" cy="20" r="1.2" fill="#CC0000"/>
+</svg>

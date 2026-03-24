@@ -1,0 +1,31 @@
+{
+  "name": "MeinTransporter.at – Transporter mieten Wien",
+  "short_name": "MeinTransporter",
+  "description": "Transporter mieten Wien ab €150/Tag. Kastenwagen & Koffer-LKW mit kostenloser Lieferung, 200 km & Vollkasko inklusive.",
+  "start_url": "/",
+  "display": "standalone",
+  "background_color": "#1A1A1A",
+  "theme_color": "#CC0000",
+  "lang": "de-AT",
+  "orientation": "portrait-primary",
+  "icons": [
+    {
+      "src": "/favicon.ico",
+      "sizes": "48x48",
+      "type": "image/x-icon"
+    }
+  ],
+  "categories": ["business", "transportation"],
+  "shortcuts": [
+    {
+      "name": "Jetzt anrufen",
+      "url": "tel:+436643060360",
+      "description": "MeinTransporter.at direkt anrufen"
+    },
+    {
+      "name": "WhatsApp",
+      "url": "https://wa.me/436643060360?text=Hallo,%20ich%20m%C3%B6chte%20einen%20Transporter%20mieten.",
+      "description": "Per WhatsApp anfragen"
+    }
+  ]
+}
